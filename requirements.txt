@@ -1,0 +1,20 @@
+# Python dependencies for BT 255CO Jupyter Book
+
+# Book builder
+jupyter-book>=0.15.1
+
+# Notebook support
+nbformat>=5.7
+nbconvert>=7.0
+
+# Word document import support
+python-docx>=0.8.11
+
+# Data science libraries (for running code cells)
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+scipy>=1.10
+scikit-learn>=1.3
+plotly>=5.14

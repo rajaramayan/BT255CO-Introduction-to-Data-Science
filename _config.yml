@@ -1,0 +1,33 @@
+# Jupyter Book configuration
+# https://jupyterbook.org/customize/config.html
+
+title: BT 255CO Introduction to Data Science
+author: Raja Ramayan
+copyright: "2024"
+
+# Do not execute notebooks on build (notes may have no runtime)
+execute:
+  execute_notebooks: "off"
+
+# Repository info (for Edit / Issues buttons)
+repository:
+  url: https://github.com/rajaramayan/BT255CO-Introduction-to-Data-Science
+  path_to_book: .
+  branch: main
+
+# HTML settings
+html:
+  use_issues_button: true
+  use_repository_button: true
+  use_edit_page_button: true
+  home_page_in_navbar: false
+  extra_navbar: >
+    Powered by <a href="https://jupyterbook.org">Jupyter Book</a>
+
+# MyST parser extensions
+parse:
+  myst_enable_extensions:
+    - colon_fence
+    - deflist
+    - dollarmath
+    - amsmath

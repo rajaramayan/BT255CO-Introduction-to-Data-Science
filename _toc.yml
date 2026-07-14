@@ -1,0 +1,27 @@
+# Table of Contents
+# https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: intro
+
+chapters:
+  - file: unit01
+    title: "Unit 1: Introduction to Data Science (4 hrs)"
+  - file: unit02
+    title: "Unit 2: Data Munging (5 hrs)"
+  - file: unit03
+    title: "Unit 3: Statistical Analysis in Python (3 hrs)"
+  - file: unit04
+    title: "Unit 4: Descriptive Statistics (4 hrs)"
+  - file: unit05
+    title: "Unit 5: Data Visualization (4 hrs)"
+  - file: unit06
+    title: "Unit 6: Machine Learning (10 hrs)"
+  - file: unit07
+    title: "Unit 7: Introduction to Big Data (5 hrs)"
+  - file: unit08
+    title: "Unit 8: Data Science Ethics and Privacy (6 hrs)"
+  - file: unit09
+    title: "Unit 9: Case Study (2 hrs)"
+  - file: lab
+    title: "Laboratory Work"
